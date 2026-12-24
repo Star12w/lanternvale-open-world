@@ -1,5 +1,11 @@
 # Lanternvale — A Tiny Open World
 
+![make.fun competition](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Star12w/lanternvale-open-world/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Star12w/lanternvale-open-world/reward.svg)
+
+Entered in the make.fun bounty [Make the best open world game](https://make.fun/bounty/best-open-world-game-20261224-0000).
+
 A complete, original 2D open-world adventure that runs in any desktop
 browser, fully offline. Every pixel is drawn with Canvas code and every
 sound is synthesized with WebAudio — no external assets, fonts, libraries
