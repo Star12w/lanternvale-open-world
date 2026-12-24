@@ -49,6 +49,16 @@ Open `game/index.html` in a desktop browser. No build step, no server.
 - Synthesized ambient pads, birdsong, chimes, splashes and bells
 - Start screen, quest HUD, minimap, and a victory screen with your stats
 
+## Screenshots
+
+![Ember Town](screenshots/lanternvale-1-town.svg)
+
+![Mirror Lake at dusk](screenshots/lanternvale-2-lake.svg)
+
+![Pinewatch Tower at night](screenshots/lanternvale-3-lighthouse.svg)
+
+![Windmill Hill road](screenshots/lanternvale-4-windmill.svg)
+
 ## Project layout
 
 ```
