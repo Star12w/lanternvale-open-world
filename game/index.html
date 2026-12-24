@@ -56,6 +56,12 @@
   #victoryStats b { color:#ffd97a; }
   #muteBtn { position:absolute; top:16px; right:262px; width:42px; height:42px; border-radius:12px;
     font-size:19px; cursor:pointer; color:#f5ecd7; }
+  @page { size: landscape; margin: 0; }
+  @media print {
+    html,body { width:100vw; height:100vh; }
+    #game { width:100vw; height:100vh; }
+    .panel { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  }
 </style>
 </head>
 <body>
