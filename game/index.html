@@ -1368,7 +1368,8 @@ function begin(){
 document.getElementById('startBtn').addEventListener('click',begin);
 document.getElementById('againBtn').addEventListener('click',()=>{ location.search=''; });
 function setupShot(n){
-  started=true; shotMode && document.getElementById('startOverlay').remove();
+  started=true; document.getElementById('startOverlay')?.remove();
+  document.getElementById('victoryOverlay').style.display='none'; won=false;
   if(n===1){ player.x=612; player.y=1795; timeOfDay=.40; questStage=0; }
   if(n===2){ player.x=2400; player.y=1630; player.mode='boat'; boat.taken=true;
     boat.x=player.x; boat.y=player.y; timeOfDay=.745; questStage=2; hasLantern=true;
@@ -1388,6 +1389,9 @@ function setupShot(n){
   refreshQuestUI();
 }
 if(shotMode) setupShot(parseInt(params.get('shot'),10)||1);
+addEventListener('keydown',e=>{
+  if(['1','2','3','4','5'].includes(e.key)&&started) setupShot(parseInt(e.key,10));
+});
 refreshQuestUI();
 requestAnimationFrame(frame);
 </script>
